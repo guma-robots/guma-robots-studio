@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/guma-robots/guma-robots-studio/specs/l0_l6_semantic_map_v1.schema.json",
+  "title": "GUMA Robots Studio L0-L6 Layered 3D Semantic Map Specification (v1.0)",
+  "description": "Public interchange schema for autonomous spatial exploration outputs, CAD/PDF prior registration, 5-zone virtual geofences, topology graphs, and 3D semantic exhibit boxes.",
+  "type": "object",
+  "required": ["schema_version", "map_id", "coordinate_frame", "layers", "fleet_sync"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "guma_l0_l6_semantic_map/1.0" },
+    "map_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$" },
+    "floor_label": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "coordinate_frame": { "type": "string", "enum": ["map", "odom_aligned"] },
+    "cad_prior": {
+      "type": "object",
+      "required": ["enabled", "registration_residual_mm"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "source_format": { "type": "string", "enum": ["dxf", "dwg", "pdf", "none"] },
+        "registration_residual_mm": { "type": "number", "minimum": 0.0, "maximum": 50.0 }
+      }
+    },
+    "layers": {
+      "type": "object",
+      "required": ["L0_metric", "L1_traversability", "L2_safety_geofences", "L3_topology", "L4_named_anchors", "L5_semantic_entities", "L6_episodic_kb"],
+      "properties": {
+        "L0_metric": {
+          "type": "object",
+          "required": ["pointcloud_format", "voxel_resolution_m"],
+          "properties": {
+            "pointcloud_format": { "type": "string", "enum": ["pcd", "ply", "las"] },
+            "voxel_resolution_m": { "type": "number", "exclusiveMinimum": 0.0, "maximum": 0.5 },
+            "odometry_source": { "type": "string", "enum": ["point_lio", "fast_lio", "external_slam"] }
+          }
+        },
+        "L1_traversability": {
+          "type": "object",
+          "required": ["grid_resolution_m", "max_slope_deg"],
+          "properties": {
+            "grid_resolution_m": { "type": "number", "exclusiveMinimum": 0.0, "maximum": 0.5 },
+            "max_slope_deg": { "type": "number", "minimum": 0.0, "maximum": 45.0 }
+          }
+        },
+        "L2_safety_geofences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["zone_id", "zone_type", "polygon_xy_m"],
+            "properties": {
+              "zone_id": { "type": "string" },
+              "zone_type": {
+                "type": "string",
+                "enum": ["prohibited", "slow_speed", "navigable_corridor", "charging_dock", "stage_envelope"]
+              },
+              "max_speed_mps": { "type": "number", "minimum": 0.0, "maximum": 3.0 },
+              "polygon_xy_m": {
+                "type": "array",
+                "minItems": 3,
+                "items": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": { "type": "number" }
+                }
+              }
+            }
+          }
+        },
+        "L3_topology": {
+          "type": "object",
+          "required": ["lane_rule", "edges"],
+          "properties": {
+            "lane_rule": { "type": "string", "enum": ["right_hand_keep", "bidirectional", "single_file"] },
+            "edges": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["from_anchor", "to_anchor", "bidirectional"],
+                "properties": {
+                  "from_anchor": { "type": "string" },
+                  "to_anchor": { "type": "string" },
+                  "bidirectional": { "type": "boolean" }
+                }
+              }
+            }
+          }
+        },
+        "L4_named_anchors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["anchor_id", "pose_xy_yaw"],
+            "properties": {
+              "anchor_id": { "type": "string" },
+              "pose_xy_yaw": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": { "type": "number" }
+              },
+              "reloc_grid_code": { "type": "string" }
+            }
+          }
+        },
+        "L5_semantic_entities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["entity_id", "label", "bbox_center_xyz_m", "bbox_size_xyz_m"],
+            "properties": {
+              "entity_id": { "type": "string" },
+              "label": { "type": "string" },
+              "bbox_center_xyz_m": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number" } },
+              "bbox_size_xyz_m": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "type": "number", "exclusiveMinimum": 0.0 } },
+              "linked_kb_doc_ids": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        },
+        "L6_episodic_kb": {
+          "type": "object",
+          "required": ["dynamic_obstacle_hz", "rag_sources"],
+          "properties": {
+            "dynamic_obstacle_hz": { "type": "number", "minimum": 1.0, "maximum": 100.0 },
+            "rag_sources": {
+              "type": "array",
+              "items": { "type": "string", "enum": ["pdf", "docx", "web_crawl", "structured_faq"] }
+            }
+          }
+        }
+      }
+    },
+    "fleet_sync": {
+      "type": "object",
+      "required": ["revision", "sha256_manifest"],
+      "properties": {
+        "revision": { "type": "integer", "minimum": 1 },
+        "sha256_manifest": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    }
+  }
+}

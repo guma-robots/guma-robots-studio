@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference GUMA Robots Studio's architecture, L0-L6 3D semantic memory taxonomy, or public interface specifications, please cite this repository."
+type: software
+title: "GUMA Robots Studio: Autonomous Spatial Exploration, L0-L6 3D Semantic Memory, and Zero-Teleoperation Full-HRI Embodied Brain Operating System"
+authors:
+  - name: "GUMA Robots Systems Engineering Team"
+repository-code: "https://github.com/guma-robots/guma-robots-studio"
+url: "https://www.lllrobots.com/en/studio.html"
+license: Apache-2.0
+version: "1.0.0-spec"
+date-released: "2026-12-09"
+keywords:
+  - embodied-ai
+  - autonomous-exploration
+  - semantic-mapping
+  - human-robot-interaction
+  - humanoid-robotics
+  - unitree-g1
+  - spatial-intelligence

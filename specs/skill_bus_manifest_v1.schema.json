@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/guma-robots/guma-robots-studio/specs/skill_bus_manifest_v1.schema.json",
+  "title": "GUMA Robots Studio Zero-Teleoperation Full-HRI Skill Bus Manifest (v1.0)",
+  "description": "Public contract defining how Embodied Brain natural-language, visual, and scheduled triggers bind to deterministic fail-closed Studio capabilities.",
+  "type": "object",
+  "required": ["schema_version", "safety_policy", "skills"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "guma_skill_bus_manifest/1.0" },
+    "safety_policy": {
+      "type": "object",
+      "required": ["fail_closed", "estop_unconditional", "geofence_enforced", "max_dag_nodes"],
+      "properties": {
+        "fail_closed": { "const": true },
+        "estop_unconditional": { "const": true },
+        "geofence_enforced": { "const": true },
+        "max_dag_nodes": { "type": "integer", "minimum": 1, "maximum": 64 }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["skill_id", "domain", "hri_triggers", "motion_class", "supported_robots", "preconditions"],
+        "properties": {
+          "skill_id": { "type": "string", "pattern": "^[a-z][a-z0-9_]{2,63}$" },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "mapping_spatial_memory",
+              "navigation_safety_locomotion",
+              "hri_voice_vision_brain",
+              "expression_manipulation",
+              "fleet_orchestration",
+              "observability_edge_ops"
+            ]
+          },
+          "hri_triggers": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "enum": ["speech_nl", "visual_vip", "visitor_gesture", "schedule_chain", "console_ui"] }
+          },
+          "motion_class": { "type": "string", "enum": ["read_only", "navigation", "whole_body_action", "manipulation_poc", "estop"] },
+          "supported_robots": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "enum": ["unitree_g1", "unitree_g1_edu", "unitree_b2", "unitree_b2_w", "unitree_as2", "unitree_as2_w", "unitree_go2_local"] }
+          },
+          "preconditions": {
+            "type": "object",
+            "required": ["require_localized", "min_battery_pct", "respect_geofence"],
+            "properties": {
+              "require_localized": { "type": "boolean" },
+              "min_battery_pct": { "type": "number", "minimum": 0.0, "maximum": 100.0 },
+              "respect_geofence": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

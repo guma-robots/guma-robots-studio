@@ -27,10 +27,12 @@
 ## 系统架构
 
 <p align="center">
-  <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="GUMA Robots Studio 闭环系统架构图" width="100%" />
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="GUMA Robots Studio 闭环系统架构图" width="100%" />
+  </a>
 </p>
 
-*图 1：**GUMA Robots Studio** 闭环系统架构 —— 将去遥控多模态人机交互触发、Fail-Closed 具身大脑 Skill-DAG 调度器、覆盖 15 个运行子系统的 32 项模块化 Studio 能力、基于前沿规划的自主空间探索与 L0–L6 三维语义记忆，以及宇树人形/四足机队的确定性硬安全包络统一为完整操作系统。*
+*图 1：**GUMA Robots Studio** 闭环系统架构 —— 将去遥控多模态人机交互触发、Fail-Closed 具身大脑 Skill-DAG 调度器、覆盖 15 个运行子系统的 32 项模块化 Studio 能力、基于前沿规划的自主空间探索与 L0–L6 三维语义记忆，以及宇树人形/四足机队的确定性硬安全包络统一为完整操作系统。**[观看 1080P 去遥控实机与自主空间探索总览片（32 s MP4）](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)**。*
 
 ---
 
@@ -115,6 +117,7 @@
 
 ## 5. 实机与控台演示
 
+- **系统总览片 · 去遥控全人机交互与自主空间探索（1080P）**：[`vid_guma_robots_studio_zero_teleop_en_1080p.mp4`](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)（覆盖前沿自主建图、L0–L6 三维语义记忆、32 项技能自然语言直调与硬安全包络实测）
 - **L0–L6 三维语义空间记忆与安全围栏**：[`gif_semantic_map_studio.gif`](https://www.lllrobots.com/assets/github-media/gif_semantic_map_studio.gif) · [`1080P MP4`](https://www.lllrobots.com/assets/github-media/vid_semantic_map_studio_1080p.mp4)
 - **9 层语义地图与多机控台实录**：[`studio_ui_showcase.png`](https://www.lllrobots.com/assets/github-media/studio_ui_showcase.png) · [`1080P MP4`](https://www.lllrobots.com/assets/media/rec_07_studio_9layer_semantic_map_1080p.mp4)
 - **免遥控前沿自主探索建图**：[`studio_feat_01_auto_explore.mp4`](https://www.lllrobots.com/assets/media/studio_feat_01_auto_explore.mp4)

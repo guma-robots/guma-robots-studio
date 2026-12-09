@@ -27,10 +27,12 @@
 ## System Architecture
 
 <p align="center">
-  <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="GUMA Robots Studio Closed-Loop System Architecture" width="100%" />
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="GUMA Robots Studio Closed-Loop System Architecture" width="100%" />
+  </a>
 </p>
 
-*Figure 1: Closed-loop architecture of **GUMA Robots Studio** — unifying zero-teleoperation multimodal HRI triggers, a fail-closed Embodied Brain Skill-DAG orchestrator, 32 modular Studio capabilities across 15 operational subsystems, autonomous frontier-based spatial exploration with L0–L6 3D semantic memory, and deterministic hardware safety envelopes across Unitree humanoid and quadruped fleets.*
+*Figure 1: Closed-loop architecture of **GUMA Robots Studio** — unifying zero-teleoperation multimodal HRI triggers, a fail-closed Embodied Brain Skill-DAG orchestrator, 32 modular Studio capabilities across 15 operational subsystems, autonomous frontier-based spatial exploration with L0–L6 3D semantic memory, and deterministic hardware safety envelopes across Unitree humanoid and quadruped fleets. **[Watch the 1080p Zero-Teleoperation Real-Hardware Overview Film (32 s, MP4)](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)**.*
 
 ---
 
@@ -116,6 +118,14 @@ Audited directly from the production **15-panel console architecture** (`247` op
 ## 5. Real-Hardware & Console Demonstrations
 
 All previews below link directly to live 1080P real-hardware and console captures:
+
+<p align="center">
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="GUMA Robots Studio Zero-Teleoperation Full-HRI and Autonomous Exploration Film" width="94%" />
+  </a><br />
+  <strong>System Overview Film: Zero-Teleoperation Full-HRI &amp; Autonomous Spatial Exploration (1080P)</strong><br />
+  <sub>End-to-end physical hardware &amp; console walkthrough: frontier autonomous mapping, L0–L6 semantic memory, 32-skill Full-HRI Brain dispatch, and deterministic safety gates (<a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">Watch 1080P MP4 · 32 s</a>)</sub>
+</p>
 
 <table>
   <tr>

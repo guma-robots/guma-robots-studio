@@ -7,9 +7,11 @@
 [![Paradigm](https://img.shields.io/badge/Paradigm-Zero--Teleop%20Full--HRI-0f172a?style=flat-square)](#1-zero-teleoperation-full-hri-paradigm)
 [![Spatial Memory](https://img.shields.io/badge/Spatial%20Memory-L0--L6%203D%20Semantic%20Map-1d4ed8?style=flat-square)](#2-autonomous-spatial-exploration--l0l6-3d-semantic-memory)
 [![Modular Skills](https://img.shields.io/badge/Studio%20Skill%20Bus-32%20Capabilities%20%C2%B7%2015%20Panels-047857?style=flat-square)](#3-modular-studio-capability-taxonomy-32-capabilities)
+[![Open CLI](https://img.shields.io/badge/Open_CLI-validate__semantic__map.py_(18_Tests)-0284c7?style=flat-square)](#open-standard-cli-zero-dependency-1-second-run)
 [![Core Runtime](https://img.shields.io/badge/Core%20Runtime-Coming%20Soon%20(Public%20Spec%20%26%20Demos)-b45309?style=flat-square)](#7-release-roadmap-coming-soon)
 [![License](https://img.shields.io/badge/Spec%20%26%20Docs-Apache--2.0-475569?style=flat-square)](./LICENSE)
 
+**[Quickstart CLI](#open-standard-cli-zero-dependency-1-second-run)** ·
 **[Architecture](#system-architecture)** ·
 **[Full-HRI Brain](#1-zero-teleoperation-full-hri-paradigm)** ·
 **[L0–L6 Exploration](#2-autonomous-spatial-exploration--l0l6-3d-semantic-memory)** ·
@@ -20,7 +22,33 @@
 **[Roadmap](#7-release-roadmap-coming-soon)** ·
 **[中文文档](./README_zh.md)**
 
+<p>
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/gif_guma_robots_studio_zero_teleop.gif" alt="GUMA Robots Studio Zero-Teleoperation Autonomous Exploration and Full-HRI Hardware Demo" width="100%" />
+  </a>
+  <br />
+  <sub><em>Live 3D LiDAR L0–L6 autonomous mapping, Unitree G1 zero-teleoperation voice/HRI dispatch, and Unitree As2-W autonomous industrial patrol &mdash; <strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">click to watch the full 1080p film (32 s, MP4)</a></strong>.</em></sub>
+</p>
+
 </div>
+
+---
+
+## Open-Standard CLI (Zero-Dependency, 1-Second Run)
+
+Validate any **`guma_l0_l6_semantic_map/1.0`** JSON map against [`specs/l0_l6_semantic_map_v1.schema.json`](./specs/l0_l6_semantic_map_v1.schema.json) plus deterministic geometric/topological safety invariants (non-self-intersecting 5-zone geofences, prohibited-zone anchor/edge clearance, and dock reachability), and export a standalone zero-CDN interactive **2D / 2.5D Isometric HTML5 visualizer**:
+
+```bash
+git clone https://github.com/guma-robots/guma-robots-studio.git && cd guma-robots-studio
+
+# 1. Validate the sample showroom L0-L6 semantic map & export interactive HTML5 viewer
+python3 tools/validate_semantic_map.py examples/sample_showroom_l0_l6.json --export-html map.html
+
+# 2. Run the full 18-test open-standard verification suite (Python 3.10+ stdlib only)
+python3 -IB -m unittest discover -s tests -v
+```
+
+> **Scope & IP Boundary**: `tools/validate_semantic_map.py` implements only the public `guma_l0_l6_semantic_map/1.0` interchange schema & geometric safety checks. Proprietary production runtime binaries, neural checkpoints, and fleet internals are not distributed here.
 
 ---
 

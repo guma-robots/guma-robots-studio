@@ -7,9 +7,11 @@
 [![交互范式](https://img.shields.io/badge/交互范式-去遥控%20全人机交互-0f172a?style=flat-square)](#1-去遥控全人机交互范式)
 [![空间记忆](https://img.shields.io/badge/空间记忆-L0--L6%20三维语义世界模型-1d4ed8?style=flat-square)](#2-自主空间探索与-l0l6-分层三维语义记忆)
 [![技能总线](https://img.shields.io/badge/Studio%20技能总线-32%20项能力%20%C2%B7%2015%20大面板-047857?style=flat-square)](#3-studio-全量模块化能力矩阵32-项)
+[![开放校验工具](https://img.shields.io/badge/开放工具-validate__semantic__map.py（18_单测）-0284c7?style=flat-square)](#1-秒运行开放标准校验与交互式可视化工具零依赖)
 [![核心引擎](https://img.shields.io/badge/核心运行时-Coming%20Soon（公开架构与演示）-b45309?style=flat-square)](#7-发布路线图coming-soon)
 [![协议](https://img.shields.io/badge/文档与接口规范-Apache--2.0-475569?style=flat-square)](./LICENSE)
 
+**[1 秒快速验证](#1-秒运行开放标准校验与交互式可视化工具零依赖)** ·
 **[系统架构](#系统架构)** ·
 **[去遥控具身大脑](#1-去遥控全人机交互范式)** ·
 **[自主探索与 L0–L6 记忆](#2-自主空间探索与-l0l6-分层三维语义记忆)** ·
@@ -20,7 +22,33 @@
 **[路线图](#7-发布路线图coming-soon)** ·
 **[English README](./README.md)**
 
+<p>
+  <a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">
+    <img src="https://www.lllrobots.com/assets/github-media/gif_guma_robots_studio_zero_teleop.gif" alt="GUMA Robots Studio 去遥控自主探索与全人机交互实机演示" width="100%" />
+  </a>
+  <br />
+  <sub><em>三维激光点云 L0–L6 实时建图、Unitree G1 去遥控语音调度导览与 As2-W 自主工业巡检 &mdash; <strong><a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">点击观看完整 1080P 实拍总览片（32 s MP4）</a></strong>。</em></sub>
+</p>
+
 </div>
+
+---
+
+## 1 秒运行开放标准校验与交互式可视化工具（零依赖）
+
+基于 Python `3.10+` 标准库零依赖运行，直接按公开 [`specs/l0_l6_semantic_map_v1.schema.json`](./specs/l0_l6_semantic_map_v1.schema.json) 协议校验任意 **L0–L6 三维语义地图 JSON**（覆盖多边形自交检测、禁行区锚点/路网穿行拦截与充电桩可达性），并一键导出离线单文件 **2D / 2.5D 等轴测交互式 HTML5 地图可视化报告**：
+
+```bash
+git clone https://github.com/guma-robots/guma-robots-studio.git && cd guma-robots-studio
+
+# 1. 校验示例展厅 L0-L6 语义地图并导出离线交互式 HTML5 可视化
+python3 tools/validate_semantic_map.py examples/sample_showroom_l0_l6.json --export-html map.html
+
+# 2. 运行全部 18 项开放规范单元测试
+python3 -IB -m unittest discover -s tests -v
+```
+
+> **边界说明**：`tools/validate_semantic_map.py` 仅实现公开 `guma_l0_l6_semantic_map/1.0` 接口规范与确定性几何安全校验，不含任何商业运行时源码或专有权重。
 
 ---
 

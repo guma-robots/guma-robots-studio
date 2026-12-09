@@ -1,0 +1,111 @@
+{
+  "schema_version": "guma_l0_l6_semantic_map/1.0",
+  "map_id": "shanghai-robotics-showroom-f1",
+  "floor_label": "F1_Main_Exhibition_Hall",
+  "coordinate_frame": "map",
+  "cad_prior": {
+    "enabled": true,
+    "source_format": "dxf",
+    "registration_residual_mm": 3.4
+  },
+  "layers": {
+    "L0_metric": {
+      "pointcloud_format": "pcd",
+      "voxel_resolution_m": 0.05,
+      "odometry_source": "point_lio"
+    },
+    "L1_traversability": {
+      "grid_resolution_m": 0.05,
+      "max_slope_deg": 18.0
+    },
+    "L2_safety_geofences": [
+      {
+        "zone_id": "glass-atrium-drop-prohibited",
+        "zone_type": "prohibited",
+        "max_speed_mps": 0.0,
+        "polygon_xy_m": [[10.0, 9.0], [16.0, 9.0], [16.0, 14.0], [10.0, 14.0]]
+      },
+      {
+        "zone_id": "visitor-lobby-slow-zone",
+        "zone_type": "slow_speed",
+        "max_speed_mps": 0.6,
+        "polygon_xy_m": [[0.0, 0.0], [9.0, 0.0], [9.0, 7.0], [0.0, 7.0]]
+      },
+      {
+        "zone_id": "main-tour-corridor",
+        "zone_type": "navigable_corridor",
+        "max_speed_mps": 1.1,
+        "polygon_xy_m": [[2.0, 6.0], [22.0, 6.0], [22.0, 8.8], [2.0, 8.8]]
+      },
+      {
+        "zone_id": "charging-bay-west",
+        "zone_type": "charging_dock",
+        "max_speed_mps": 0.4,
+        "polygon_xy_m": [[-2.0, -1.5], [1.5, -1.5], [1.5, 1.5], [-2.0, 1.5]]
+      },
+      {
+        "zone_id": "g1-demo-stage-envelope",
+        "zone_type": "stage_envelope",
+        "max_speed_mps": 0.8,
+        "polygon_xy_m": [[17.5, 9.5], [23.5, 9.5], [23.5, 15.5], [17.5, 15.5]]
+      }
+    ],
+    "L3_topology": {
+      "lane_rule": "right_hand_keep",
+      "edges": [
+        { "from_anchor": "dock_01", "to_anchor": "reception_greet", "bidirectional": true },
+        { "from_anchor": "reception_greet", "to_anchor": "corridor_mid", "bidirectional": true },
+        { "from_anchor": "corridor_mid", "to_anchor": "booth_b2_industrial", "bidirectional": true },
+        { "from_anchor": "booth_b2_industrial", "to_anchor": "stage_g1_demo", "bidirectional": true },
+        { "from_anchor": "corridor_mid", "to_anchor": "booth_dexhand_lab", "bidirectional": true },
+        { "from_anchor": "booth_dexhand_lab", "to_anchor": "reception_greet", "bidirectional": true }
+      ]
+    },
+    "L4_named_anchors": [
+      { "anchor_id": "dock_01", "pose_xy_yaw": [0.0, 0.0, 0.0], "reloc_grid_code": "A1-DOCK" },
+      { "anchor_id": "reception_greet", "pose_xy_yaw": [4.5, 3.5, 0.785], "reloc_grid_code": "B2-ENTRY" },
+      { "anchor_id": "corridor_mid", "pose_xy_yaw": [8.5, 7.4, 0.0], "reloc_grid_code": "C3-HALL" },
+      { "anchor_id": "booth_b2_industrial", "pose_xy_yaw": [17.0, 7.4, 1.571], "reloc_grid_code": "D3-QUAD" },
+      { "anchor_id": "stage_g1_demo", "pose_xy_yaw": [20.5, 12.5, -1.571], "reloc_grid_code": "E4-STAGE" },
+      { "anchor_id": "booth_dexhand_lab", "pose_xy_yaw": [6.5, 12.0, 3.141], "reloc_grid_code": "B4-HAND" }
+    ],
+    "L5_semantic_entities": [
+      {
+        "entity_id": "exhibit_b2_ex",
+        "label": "Unitree B2-Ex Industrial Quadruped",
+        "bbox_center_xyz_m": [17.0, 5.2, 0.55],
+        "bbox_size_xyz_m": [1.4, 0.9, 1.1],
+        "linked_kb_doc_ids": ["kb_b2_ex_datasheet", "kb_oil_gas_solution"]
+      },
+      {
+        "entity_id": "exhibit_g1_29dof",
+        "label": "Unitree G1 29-DoF Humanoid Stage",
+        "bbox_center_xyz_m": [20.5, 13.8, 0.75],
+        "bbox_size_xyz_m": [2.2, 1.6, 1.5],
+        "linked_kb_doc_ids": ["kb_g1_specs", "kb_motion_studio_spec"]
+      },
+      {
+        "entity_id": "exhibit_dexhand_bench",
+        "label": "6-Joint DexHand Bench",
+        "bbox_center_xyz_m": [5.0, 13.5, 0.9],
+        "bbox_size_xyz_m": [1.5, 0.8, 1.0],
+        "linked_kb_doc_ids": ["kb_dexhand_can_spec"]
+      },
+      {
+        "entity_id": "reception_desk",
+        "label": "Showroom Reception Console",
+        "bbox_center_xyz_m": [3.0, 1.5, 0.6],
+        "bbox_size_xyz_m": [2.4, 1.0, 1.2],
+        "linked_kb_doc_ids": ["kb_visitor_faq"]
+      }
+    ],
+    "L6_episodic_kb": {
+      "dynamic_obstacle_hz": 10.0,
+      "rag_sources": ["pdf", "docx", "structured_faq"]
+    }
+  },
+  "fleet_sync": {
+    "revision": 4,
+    "sha256_manifest": "4c9a0d2f8e6b1a3c5d7e9f0123456789abcdef0123456789abcdef0123456789"
+  }
+}

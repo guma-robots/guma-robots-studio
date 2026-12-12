@@ -8,12 +8,14 @@
 [![Spatial Memory](https://img.shields.io/badge/Spatial%20Memory-L0--L6%203D%20Semantic%20Map-1d4ed8?style=flat-square)](#2-autonomous-spatial-exploration--l0l6-3d-semantic-memory)
 [![Modular Skills](https://img.shields.io/badge/Studio%20Skill%20Bus-32%20Capabilities%20%C2%B7%2015%20Panels-047857?style=flat-square)](#3-modular-studio-capability-taxonomy-32-capabilities)
 [![Open CLI](https://img.shields.io/badge/Open_CLI-validate__semantic__map.py_(18_Tests)-0284c7?style=flat-square)](#open-standard-cli-zero-dependency-1-second-run)
-[![3D Sandbox](https://img.shields.io/badge/3D_Sandbox-No_Login_Live-0d9488?style=flat-square)](https://www.lllrobots.com/studio-demo/)
+[![3D Sandbox](https://img.shields.io/badge/3D_Studio_Sandbox-No_Login_Live-0d9488?style=flat-square)](https://www.lllrobots.com/studio-demo/)
+[![8-Scene Motion Sandbox](https://img.shields.io/badge/8--Scene_Motion_Sandbox-No_Login_Live-0284c7?style=flat-square)](https://www.lllrobots.com/motion-demo/)
 [![License](https://img.shields.io/badge/Spec%20%26%20Docs-Apache--2.0-475569?style=flat-square)](./LICENSE)
 
 **[Quickstart CLI](#open-standard-cli-zero-dependency-1-second-run)** ·
 **[Live UI Operations](#live-studio-workflow-animations)** ·
-**[3D Sandbox](https://www.lllrobots.com/studio-demo/)** ·
+**[3D Studio Sandbox](https://www.lllrobots.com/studio-demo/)** ·
+**[8-Scene Motion Sandbox](https://www.lllrobots.com/motion-demo/)** ·
 **[Architecture](#system-architecture)** ·
 **[L0–L6 Exploration](#2-autonomous-spatial-exploration--l0l6-3d-semantic-memory)** ·
 **[32-Skill Matrix](#3-modular-studio-capability-taxonomy-32-capabilities)** ·
@@ -26,7 +28,7 @@
 
 ## Live Studio Workflow Animations
 
-Explore every core workflow directly in our **no-login Interactive 3D Virtual Sandbox** at **[`https://www.lllrobots.com/studio-demo/`](https://www.lllrobots.com/studio-demo/)** (or review full product documentation at [`https://www.lllrobots.com/en/studio.html`](https://www.lllrobots.com/en/studio.html)).
+Explore every spatial &amp; fleet workflow directly in our **no-login Interactive 3D Virtual Sandbox** at **[`https://www.lllrobots.com/studio-demo/`](https://www.lllrobots.com/studio-demo/)** (3 skeletal `G1` robots + live first-person camera PiP), test the **8-scene 50 Hz Motion Sandbox** at **[`https://www.lllrobots.com/motion-demo/`](https://www.lllrobots.com/motion-demo/)**, or review full specs at [`https://www.lllrobots.com/en/studio.html`](https://www.lllrobots.com/en/studio.html).
 
 <table>
   <tr>

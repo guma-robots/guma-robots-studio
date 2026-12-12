@@ -8,12 +8,14 @@
 [![空间记忆](https://img.shields.io/badge/空间记忆-L0--L6%20三维语义世界模型-1d4ed8?style=flat-square)](#2-自主空间探索与-l0l6-分层三维语义记忆)
 [![技能总线](https://img.shields.io/badge/Studio%20技能总线-32%20项能力%20%C2%B7%2015%20大面板-047857?style=flat-square)](#3-studio-全量模块化能力矩阵32-项)
 [![开放校验工具](https://img.shields.io/badge/开放工具-validate__semantic__map.py（18_单测）-0284c7?style=flat-square)](#1-秒运行开放标准校验与交互式可视化工具零依赖)
-[![3D沙盒](https://img.shields.io/badge/在线3D沙盒-免登录直连-0d9488?style=flat-square)](https://www.lllrobots.com/studio-demo/)
+[![3D沙盒](https://img.shields.io/badge/3D空间沙盒-免登录直连-0d9488?style=flat-square)](https://www.lllrobots.com/studio-demo/)
+[![8场景动作沙盒](https://img.shields.io/badge/8场景动作沙盒-免登录直连-0284c7?style=flat-square)](https://www.lllrobots.com/motion-demo/)
 [![协议](https://img.shields.io/badge/文档与接口规范-Apache--2.0-475569?style=flat-square)](./LICENSE)
 
 **[1 秒快速验证](#1-秒运行开放标准校验与交互式可视化工具零依赖)** ·
 **[操作过程动图](#操作过程高清动图实录)** ·
-**[在线 3D 沙盒](https://www.lllrobots.com/studio-demo/)** ·
+**[在线 3D 空间沙盒](https://www.lllrobots.com/studio-demo/)** ·
+**[8 场景动作沙盒](https://www.lllrobots.com/motion-demo/)** ·
 **[系统架构](#系统架构)** ·
 **[L0–L6 记忆](#2-自主空间探索与-l0l6-分层三维语义记忆)** ·
 **[32 项能力矩阵](#3-studio-全量模块化能力矩阵32-项)** ·
@@ -26,7 +28,7 @@
 
 ## 操作过程高清动图实录
 
-无需登录即可在 **[在线 3D 虚拟空间沙盒 (`https://www.lllrobots.com/studio-demo/`)](https://www.lllrobots.com/studio-demo/)** 亲自试用空间建图与多机控制台（产品详页见 [`https://www.lllrobots.com/studio.html`](https://www.lllrobots.com/studio.html)）。
+无需登录即可在 **[在线 3D 虚拟空间沙盒 (`https://www.lllrobots.com/studio-demo/`)](https://www.lllrobots.com/studio-demo/)**（3 台骨骼驱动 `G1` + 第一视角实拍监控）亲自试用空间建图与多机控制，或进入 **[8 场景 50 Hz 动作预演沙盒 (`https://www.lllrobots.com/motion-demo/`)](https://www.lllrobots.com/motion-demo/)** 交互体验多机编排（产品详页见 [`https://www.lllrobots.com/studio.html`](https://www.lllrobots.com/studio.html)）。
 
 <table>
   <tr>

@@ -19,5 +19,5 @@ limitations under the License.
 Notice: This Apache-2.0 license applies strictly to the public documentation,
 architecture diagrams, and JSON-Schema interface specifications published in
 this repository. Core production runtime software, trained neural weights, and
-commercial fleet orchestration binaries of GUMA Robots Studio are separately
+commercial fleet orchestration binaries of Robots Studio are separately
 licensed and are not distributed in this repository.

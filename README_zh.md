@@ -1,6 +1,6 @@
 <div align="center">
 
-# GUMA Robots Studio
+# Robots Studio
 
 ### 面向宇树机器人集群的自主空间探索、L0–L6 三维语义记忆与去遥控全人机交互具身大脑操作系统
 
@@ -93,11 +93,11 @@ python3 -IB -m unittest discover -s tests -v
 
 <p align="center">
   <a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">
-    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="GUMA Robots Studio 闭环系统架构图" width="100%" />
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="Robots Studio 闭环系统架构图" width="100%" />
   </a>
 </p>
 
-*图 1：**GUMA Robots Studio** 闭环系统架构 —— 将去遥控多模态人机交互触发、Fail-Closed 具身大脑 Skill-DAG 调度器、覆盖 15 个运行子系统的 32 项模块化 Studio 能力、基于前沿规划的自主空间探索与 L0–L6 三维语义记忆，以及宇树人形/四足机队的确定性硬安全包络统一为完整操作系统。**[观看 1080P 去遥控实机总览片（32 s MP4）](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)**。*
+*图 1：**Robots Studio** 闭环系统架构 —— 将去遥控多模态人机交互触发、Fail-Closed 具身大脑 Skill-DAG 调度器、覆盖 15 个运行子系统的 32 项模块化 Studio 能力、基于前沿规划的自主空间探索与 L0–L6 三维语义记忆，以及宇树人形/四足机队的确定性硬安全包络统一为完整操作系统。**[观看 1080P 去遥控实机总览片（32 s MP4）](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)**。*
 
 ---
 
@@ -105,7 +105,7 @@ python3 -IB -m unittest discover -s tests -v
 
 当前人形机器人与四足机器人在展厅、科研园区和工业场站中的实际运行，仍高度依赖 **1 对 1 人工手柄遥控** 与割裂的 ROS 2 单功能脚本——SLAM 建图、避障导航、语音对话、灵巧手控制和多机调度各自为政。
 
-**GUMA Robots Studio** 是围绕两大核心原则构建的具身智能操作系统与空间车队控台：
+**Robots Studio** 是围绕两大核心原则构建的具身智能操作系统与空间车队控台：
 
 1. **自主空间探索与持久化 L0–L6 三维语义记忆**：让机器人在未知场地免手柄自主建图，支持与 CAD/PDF 建筑平面图先验对齐（配准残差 `3.4 mm`），构建可检索的 **L0–L6 分层三维语义世界模型**，并实现“一次建图、全队同步”；
 2. **去遥控全人机交互执行（Zero-Teleoperation Full-HRI）**：由 **具身大脑（Embodied Brain）** 将自然语言（10+ 语种全双工打断与自声回声屏蔽）、多模态视觉线索与自主任务链，经由 Fail-Closed 确定性 **Skill-DAG 安全闸门** 直接触发全部 **32 项模块化 Studio 能力**，在保留 5 类虚拟安全围栏与全局硬急停的前提下彻底移除日常运行中的手柄飞手。
@@ -140,7 +140,7 @@ python3 -IB -m unittest discover -s tests -v
 | **1. 自主建图与空间记忆** | **6** | ① AI 自主探索建图 · ② 3D LiDAR + CAD/PDF 先验对齐（`3.4 mm`） · ③ 开机/按格自动重定位 · ④ L0–L6 9 层语义编辑器 · ⑤ 3D 展项语义框 · ⑥ 一次建图全队同步与多地图页签 |
 | **2. 导航、安全与运控治理** | **7** | ⑦ 多点导览与巡检排程 · ⑧ `10 Hz` 3D 激光避障与错峰 · ⑨ 5 类虚拟安全围栏 · ⑩ 全局硬急停 · ⑪ 多档限速 · ⑫ 全套运控状态服务 · ⑬ 任务链暂停/恢复与轨迹管理 |
 | **3. 全人机交互语音与大脑** | **7** | ⑭ 自然语言全技能触发 · ⑮ 全双工多语种对话（`10+` 语种） · ⑯ 企业 RAG 问答与网页抓取 · ⑰ 多角色切换 · ⑱ 授权 VIP 迎宾与手势识别 · ⑲ 对话工具调试器 · ⑳ 云/端三路语音管线 |
-| **4. 全身表达与操作能力** | **4** | ㉑ 6 关节灵巧手控制（`Dex3-1` / `Dex5-1`） · ㉒ 原生联动 `GUMA Motion Studio` 节目播放 · ㉓ VR 遥操作与数采桥接 · ㉔ 双臂自主搬箱 *（场景 PoC 研发验证阶段，受控环境 &gt;90%）* |
+| **4. 全身表达与操作能力** | **4** | ㉑ 6 关节灵巧手控制（`Dex3-1` / `Dex5-1`） · ㉒ 原生联动 `Motion Studio` 节目播放 · ㉓ VR 遥操作与数采桥接 · ㉔ 双臂自主搬箱 *（场景 PoC 研发验证阶段，受控环境 &gt;90%）* |
 | **5. 多机编队协同调度** | **4** | ㉕ 5 种参数化队形时间轴 · ㉖ 多机走廊自动错峰 · ㉗ 车队媒体/动作同步 · ㉘ 角色子账号与集群管理 |
 | **6. 可观测性与边缘运维** | **4** | ㉙ `240p–1080p` 自适应 FPV · ㉚ 运营 KPI 复盘 · ㉛ CycloneDDS 网络健康诊断 · ㉜ 多机型抽象（`G1 / G1 EDU / B2 / B2-Ex / As2 X-EDU` 及 `Go2 EDU` 本地集成） |
 
@@ -165,3 +165,11 @@ python3 -IB -m unittest discover -s tests -v
 ---
 
 由 **GUMA Robots Systems Engineering** 维护（[`https://www.lllrobots.com/studio.html`](https://www.lllrobots.com/studio.html) · 在线 3D 沙盒：[`https://www.lllrobots.com/studio-demo/`](https://www.lllrobots.com/studio-demo/)）。
+
+---
+
+## 配套开源生态与免登录在线工作台
+
+- **免登录在线交互工作台**：[Robots Studio](https://www.lllrobots.com/studio-demo/) · [Motion Studio](https://www.lllrobots.com/motion-demo/) · [DAQ Center](https://www.lllrobots.com/daq-demo/)
+- **开源工具与基准数据集**：[`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit)（具身数采质检） · [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics)（宇树开源全栈索引） · [Hugging Face `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)
+- **整机采购与维保生态**：[鼓马机器人 GUMA Robots](https://www.lllrobots.com/) · [GoomRobot](https://goomrobot.com/) · [Robsbao](https://robsbao.com/)

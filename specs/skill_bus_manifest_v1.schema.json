@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/guma-robots/guma-robots-studio/specs/skill_bus_manifest_v1.schema.json",
-  "title": "GUMA Robots Studio Zero-Teleoperation Full-HRI Skill Bus Manifest (v1.0)",
+  "title": "Robots Studio Zero-Teleoperation Full-HRI Skill Bus Manifest (v1.0)",
   "description": "Public contract defining how Embodied Brain natural-language, visual, and scheduled triggers bind to deterministic fail-closed Studio capabilities.",
   "type": "object",
   "required": ["schema_version", "safety_policy", "skills"],

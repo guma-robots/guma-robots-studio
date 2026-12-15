@@ -1,6 +1,6 @@
 <div align="center">
 
-# GUMA Robots Studio
+# Robots Studio
 
 ### Autonomous Spatial Exploration, L0–L6 3D Semantic Memory, and Zero-Teleoperation Full-HRI Embodied Brain Operating System
 
@@ -93,11 +93,11 @@ python3 -IB -m unittest discover -s tests -v
 
 <p align="center">
   <a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">
-    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="GUMA Robots Studio Closed-Loop System Architecture" width="100%" />
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="Robots Studio Closed-Loop System Architecture" width="100%" />
   </a>
 </p>
 
-*Figure 1: Closed-loop architecture of **GUMA Robots Studio** — unifying zero-teleoperation multimodal HRI triggers, a fail-closed Embodied Brain Skill-DAG orchestrator, 32 modular Studio capabilities across 15 operational subsystems, autonomous frontier-based spatial exploration with L0–L6 3D semantic memory, and deterministic hardware safety envelopes across Unitree humanoid and quadruped fleets. **[Watch the 1080p Zero-Teleoperation Real-Hardware Overview Film (32 s, MP4)](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)**.*
+*Figure 1: Closed-loop architecture of **Robots Studio** — unifying zero-teleoperation multimodal HRI triggers, a fail-closed Embodied Brain Skill-DAG orchestrator, 32 modular Studio capabilities across 15 operational subsystems, autonomous frontier-based spatial exploration with L0–L6 3D semantic memory, and deterministic hardware safety envelopes across Unitree humanoid and quadruped fleets. **[Watch the 1080p Zero-Teleoperation Real-Hardware Overview Film (32 s, MP4)](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)**.*
 
 ---
 
@@ -105,7 +105,7 @@ python3 -IB -m unittest discover -s tests -v
 
 Real-world deployments of humanoid and quadruped robots in exhibitions, research campuses, and industrial facilities remain overwhelmingly bound to **1-to-1 human joystick teleoperation** and fragmented ROS 2 launch scripts in which SLAM, obstacle avoidance, conversational AI, dexterous manipulation, and multi-robot scheduling operate as disconnected silos.
 
-**GUMA Robots Studio** is an embodied-intelligence operating system and spatial fleet console engineered around two foundational pillars:
+**Robots Studio** is an embodied-intelligence operating system and spatial fleet console engineered around two foundational pillars:
 
 1. **Autonomous Spatial Exploration & Persistent L0–L6 3D Semantic Memory** — enabling legged and humanoid robots to map unknown venues without manual joystick sweeps, align live 3D LiDAR point clouds against optional CAD/PDF architectural floorplan priors (`3.4 mm` registration residual), build a queryable **L0–L6 layered 3D semantic world model**, and synchronize annotated maps fleet-wide in one operation.
 2. **Zero-Teleoperation Full-HRI Execution** — where an **Embodied Brain** translates natural speech (`10+` languages with full-duplex barge-in and self-voice echo shielding), visual/spatial cues, and autonomous mission schedules into **32 modular Studio capabilities** through a fail-closed deterministic **Skill-DAG safety gate**—removing manual RC operators from routine deployment while preserving hard virtual geofences and always-on hardware E-Stop guarantees.
@@ -114,7 +114,7 @@ Real-world deployments of humanoid and quadruped robots in exhibitions, research
 
 ## 1. Zero-Teleoperation Full-HRI Paradigm
 
-In conventional embodied demos, conversational AI only outputs synthesized speech while locomotion, navigation, posture changes, and gestures still rely on a hidden human operator holding a handheld controller. **GUMA Robots Studio** closes the full perception–cognition–action loop through an **Embodied Brain × Unified Skill Bus** architecture:
+In conventional embodied demos, conversational AI only outputs synthesized speech while locomotion, navigation, posture changes, and gestures still rely on a hidden human operator holding a handheld controller. **Robots Studio** closes the full perception–cognition–action loop through an **Embodied Brain × Unified Skill Bus** architecture:
 
 - **Full-HRI Natural Triggering**: Every operational capability available in the 15-panel Studio console—autonomous mapping, relocalization, multi-waypoint touring, speed governance, posture transitions, 6-joint dexterous hand gestures, motion-program execution, FPV telemetry, and enterprise RAG Q&A—is registered on a single typed **Skill Bus** invocable via:
   - **Spoken Natural Language**: `10+` languages, custom wake words, full-duplex barge-in, self-voice echo shielding, and a three-route speech pipeline (domestic low-latency cloud, overseas multi-region cloud, and local offline fallback).
@@ -153,7 +153,7 @@ Audited across the **15-panel console architecture** (`247` operational controls
 | **1. Autonomous Mapping & Spatial Memory** | **6** | ① AI Auto-Exploration Mapping · ② 3D LiDAR + CAD/PDF Floorplan Prior Alignment (`3.4 mm` residual) · ③ Startup & Grid-Code Auto-Relocalization · ④ L0–L6 / 9-Layer Semantic Map Editor · ⑤ 3D Semantic Exhibit & Asset Bounding Boxes · ⑥ Map-Once Fleet-Wide Sync & Multi-Map Floor Tabs |
 | **2. Navigation, Safety & Locomotion Control** | **7** | ⑦ Multi-Waypoint Exhibition Tour & Patrol Scheduling · ⑧ `10 Hz` 3D LiDAR Dynamic Obstacle Avoidance & Auto-Stagger · ⑨ 5-Zone Virtual Safety Geofences · ⑩ Always-On Global Hardware/Software E-Stop · ⑪ Variable Speed Governor (`0.4 / 1.0 / 2.0 / 3.0 m/s`) · ⑫ Full Locomotion State Services (Zero-Torque / Damping / Locked Stand / Sit / Stand-Up / Walk-Run / Adaptive Recovery) · ⑬ Task-Chain Pause/Resume & Trajectory Management |
 | **3. Full-HRI Voice, Vision & Embodied Brain** | **7** | ⑭ Natural-Language Full-Skill Triggering (Zero Teleop) · ⑮ Full-Duplex Barge-In Multilingual Dialogue (`10+` languages + Wake Words + Echo Shielding) · ⑯ Enterprise PDF/Word RAG Q&A & One-Click Website KB Ingestion · ⑰ Role-Switched Personas (Guide / Support / Host) & Prompt Tuning · ⑱ Authorized VIP Visual Greeting & Visitor Gesture Interaction · ⑲ Live RAG & Tool-Call Conversation Debugger · ⑳ Three-Route Speech Pipeline (Domestic Cloud / Overseas Cloud / Local Offline Fallback) |
-| **4. Whole-Body Expression & Manipulation** | **4** | ㉑ 6-Joint Dexterous Hand Control & Gesture Library (`Dex3-1` / `Dex5-1`) · ㉒ Native `GUMA Motion Studio` Whole-Body Action & Program Triggering · ㉓ VR Teleoperation & Imitation Data-Collection Bridge · ㉔ Dual-Arm Autonomous Box Carrying *(strictly Scene PoC R&D validation stage, >90% in controlled lab tests; not claimed as unmanned-factory mass production)* |
+| **4. Whole-Body Expression & Manipulation** | **4** | ㉑ 6-Joint Dexterous Hand Control & Gesture Library (`Dex3-1` / `Dex5-1`) · ㉒ Native `Motion Studio` Whole-Body Action & Program Triggering · ㉓ VR Teleoperation & Imitation Data-Collection Bridge · ㉔ Dual-Arm Autonomous Box Carrying *(strictly Scene PoC R&D validation stage, >90% in controlled lab tests; not claimed as unmanned-factory mass production)* |
 | **5. Multi-Robot Fleet Orchestration** | **4** | ㉕ Multi-Robot Fleet Formation Timeline (`5` parametric shapes + scrub preview) · ㉖ Multi-Robot Auto-Staggered Corridor & Mission Dispatch · ㉗ Fleet Media & Action-Library Synchronization · ㉘ Role-Based Sub-Accounts & Multi-Robot Provisioning Manager |
 | **6. Observability, Telemetry & Edge Ops** | **4** | ㉙ Adaptive `240p–1080p` Live FPV Video Monitoring · ㉚ Operational KPI Analytics & One-Line AI Session Recap · ㉛ Remote Diagnostics & CycloneDDS Network Health Verification · ㉜ Multi-Platform Unitree Fleet Abstraction (`G1 / G1 EDU / B2 / B2-Ex / As2 X-EDU`, plus `Go2 EDU` local patrol integration) |
 
@@ -201,7 +201,7 @@ See [`ROADMAP.md`](./ROADMAP.md) for milestone details (`v1.1.0` adds live 6-wor
 
 ```bibtex
 @misc{guma2026robotsstudio,
-  title        = {GUMA Robots Studio: Autonomous Spatial Exploration, L0--L6 3D Semantic Memory, and Zero-Teleoperation Full-HRI Embodied Brain Operating System},
+  title        = {Robots Studio: Autonomous Spatial Exploration, L0--L6 3D Semantic Memory, and Zero-Teleoperation Full-HRI Embodied Brain Operating System},
   author       = {GUMA Robots Systems Engineering Team},
   year         = {2026},
   howpublished = {\url{https://github.com/guma-robots/guma-robots-studio}},
@@ -212,3 +212,11 @@ See [`ROADMAP.md`](./ROADMAP.md) for milestone details (`v1.1.0` adds live 6-wor
 ---
 
 Maintained by **GUMA Robots Systems Engineering** ([`https://www.lllrobots.com/en/studio.html`](https://www.lllrobots.com/en/studio.html) · Live 3D Sandbox: [`https://www.lllrobots.com/studio-demo/`](https://www.lllrobots.com/studio-demo/)).
+
+---
+
+## Companion Open-Source Ecosystem & Online Workbenches
+
+- **Zero-Login Online Workbenches**: [Robots Studio](https://www.lllrobots.com/studio-demo/) · [Motion Studio](https://www.lllrobots.com/motion-demo/) · [DAQ Center](https://www.lllrobots.com/daq-demo/)
+- **Open Tools & Benchmark Data**: [`humanoid-daq-audit`](https://github.com/guma-robots/humanoid-daq-audit) (Episode QA) · [`awesome-unitree-robotics`](https://github.com/guma-robots/awesome-unitree-robotics) (Curated Index) · [Hugging Face `zbr/unitree-sim2real-preflight-bench`](https://huggingface.co/datasets/zbr/unitree-sim2real-preflight-bench)
+- **Hardware & Fleet Sourcing**: [GUMA Robots](https://www.lllrobots.com/) · [GoomRobot](https://goomrobot.com/) · [Robsbao](https://robsbao.com/)

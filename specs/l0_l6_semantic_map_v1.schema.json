@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/guma-robots/guma-robots-studio/specs/l0_l6_semantic_map_v1.schema.json",
-  "title": "GUMA Robots Studio L0-L6 Layered 3D Semantic Map Specification (v1.0)",
+  "title": "Robots Studio L0-L6 Layered 3D Semantic Map Specification (v1.0)",
   "description": "Public interchange schema for autonomous spatial exploration outputs, CAD/PDF prior registration, 5-zone virtual geofences, topology graphs, and 3D semantic exhibit boxes.",
   "type": "object",
   "required": ["schema_version", "map_id", "coordinate_frame", "layers", "fleet_sync"],

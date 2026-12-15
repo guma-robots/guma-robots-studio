@@ -1,4 +1,4 @@
-# GUMA Robots Studio — Public Release Roadmap (`Coming Soon`)
+# Robots Studio — Public Release Roadmap (`Coming Soon`)
 
 This roadmap outlines the planned public artifacts for **`guma-robots/guma-robots-studio`**. Core production fleet runtime binaries, proprietary neural checkpoints, and fleet provisioning internals remain closed/commercially licensed.
 

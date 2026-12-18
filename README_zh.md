@@ -78,8 +78,8 @@
       <sub>10+ 语种全双工 RAG 企业知识问答 + Fail-Closed Skill-DAG 安全门控</sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://cdn.lllrobots.com/assets/gifs/studio_ops/op_rs_06_sim2real_physical_loop.webp" alt="仿真训练 vs 真机自主作业与闭环验收 PoC" width="100%" /><br />
-      <strong>6. 仿真训练 vs 真机自主作业与闭环验收（PoC）</strong><br />
+      <img src="https://cdn.lllrobots.com/assets/gifs/studio_ops/op_rs_06_sim2real_physical_loop.webp" alt="仿真训练 vs 真机自主作业与实测验收 PoC" width="100%" /><br />
+      <strong>6. 仿真训练 vs 真机自主作业与实测验收（PoC）</strong><br />
       <sub>GUMA 50Hz 全身实时防抖核护航，G1 双臂搬箱为场景 PoC 研发验证（受控测试 &gt;90%）</sub>
     </td>
   </tr>
@@ -109,11 +109,11 @@ python3 -IB -m unittest discover -s tests -v
 
 <p align="center">
   <a href="https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4">
-    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="Robots Studio 闭环系统架构图" width="100%" />
+    <img src="https://www.lllrobots.com/assets/github-media/arch_guma_robots_studio_paper.png" alt="Robots Studio 控制回路架构图" width="100%" />
   </a>
 </p>
 
-*图 1：**Robots Studio** 闭环系统架构 —— 将去遥控多模态人机交互触发、Fail-Closed 具身大脑 Skill-DAG 调度器、覆盖 15 个运行子系统的 32 项模块化 Studio 能力、基于前沿规划的自主空间探索与 L0–L6 三维语义记忆，以及宇树人形/四足机队的确定性硬安全包络统一为完整操作系统。**[观看 1080P 去遥控实机总览片（32 s MP4）](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)**。*
+*图 1：**Robots Studio** 控制回路架构 —— 将去遥控多模态人机交互触发、Fail-Closed 具身大脑 Skill-DAG 调度器、覆盖 15 个运行子系统的 32 项模块化 Studio 能力、基于前沿规划的自主空间探索与 L0–L6 三维语义记忆，以及宇树人形/四足机队的确定性硬安全包络统一为完整操作系统。**[观看 1080P 去遥控实机总览片（32 s MP4）](https://www.lllrobots.com/assets/github-media/vid_guma_robots_studio_zero_teleop_en_1080p.mp4)**。*
 
 ---
 

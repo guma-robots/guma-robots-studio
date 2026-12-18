@@ -30,6 +30,18 @@
 
 ---
 
+
+<!-- R51_ENTERPRISE_DEV_DELIVERY:START -->
+> ### Enterprise Delivery: Showroom Navigation & Tour Guide Development (Unitree Full Lineup)
+> Production custom development for corporate showrooms, science museums, and overseas delegations in Shanghai: multi-floor 3D semantic mapping, autonomous obstacle avoidance, voice Q&A HRI, and live showroom handover (`G1 / R1 / Go2 / B2`; `H1-2 / H2 / H2-X` restricted to research/static display; `custom_quote_only`).
+> - **Engineering & Showroom Links**: [Showroom Navigation Solution (EN)](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=dev_card_r51&utm_campaign=guma-robots-studio) · [3D Studio Sandbox (No Login)](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=dev_card_r51&utm_campaign=guma-robots-studio) · [Book Shanghai Showroom Live Demo (Overseas & Local)](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=dev_card_r51&utm_campaign=guma-robots-studio) · [Custom Dev Quote](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=dev_card_r51&utm_campaign=guma-robots-studio)
+> - **Direct Engineering Contact**: Hotline `400-160-6010` · Email `hi@lllrobots.com` · WhatsApp `+86 199 0379 9558` · Pre-Owned 48-Pt Desk `hello@info.robotandpet.com` (`400-110-1606`)
+>
+> ### 企业级开发交付：宇树全品类展厅自主导航与导览系统定制
+> 承接企业展厅、科技馆、品牌中心及海外来沪科技考察团实地接待：多层 3D 语义建图、动态避障导览、语音讲解交互与现场交付（`G1 / R1 / Go2 / B2` 实景交付；`H1-2 / H2 / H2-X` 仅用于科研验证与静态展陈；按项目需求书面报价）。
+> - **开发对接与上海展厅入口**: [展厅自主导航与导览开发方案 (ZH)](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=dev_card_r51_zh&utm_campaign=guma-robots-studio) · [3D Studio 免登录沙箱](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=dev_card_r51_zh&utm_campaign=guma-robots-studio) · [预约上海真机展厅实地看机 / 海外科技研学接待](https://www.lllrobots.com/shanghai-showroom.html?utm_source=github&utm_medium=dev_card_r51_zh&utm_campaign=guma-robots-studio) · [获取开发定制报价](https://www.lllrobots.com/contact.html?utm_source=github&utm_medium=dev_card_r51_zh&utm_campaign=guma-robots-studio)
+> - **官方商务与技术支持**：上海鼓马机器人 `400-160-6010` / `hi@lllrobots.com` · WhatsApp `+86 199 0379 9558` · 机复宝二手验机 `400-110-1606`
+<!-- R51_ENTERPRISE_DEV_DELIVERY:END -->
 ## 操作过程高清动图实录
 
 无需登录即可在 **[在线 3D 虚拟空间沙盒 (`https://www.lllrobots.com/studio-demo/`)](https://www.lllrobots.com/studio-demo/)**（3 台骨骼驱动 `G1` + 第一视角实拍监控）亲自试用空间建图与多机控制，或进入 **[8 场景 50 Hz 动作预演沙盒 (`https://www.lllrobots.com/motion-demo/`)](https://www.lllrobots.com/motion-demo/)** 交互体验多机编排（产品详页见 [`https://www.lllrobots.com/studio.html`](https://www.lllrobots.com/studio.html)）。

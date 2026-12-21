@@ -1,14 +1,13 @@
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=guma-robots-studio) | CN `400-160-6010` / Used `400-110-1606`
-> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=guma-robots-studio) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=guma-robots-studio) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=guma-robots-studio) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=guma-robots-studio)
-> **Custom Dev & Shanghai Showroom**: [**Showroom Autonomous Nav & Fleet Dev**](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=guma-robots-studio) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r62&utm_campaign=guma-robots-studio)
+> **Engineer & Buyer Direct Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**3-Field Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-robots-studio) | CN `400-160-6010` / Pre-Owned `400-110-1606`
+> **New Unitree Export & Custom Dev**: [**goomrobot.com Wholesale Quote (EXW-DDP)**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-robots-studio) | [**Robots Studio Sandbox & Custom Nav**](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-robots-studio) | [**Shanghai Showroom**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-robots-studio)
+> **48-Pt Checked Pre-Owned Unitree**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-robots-studio) | [**Used Valuation Guide**](https://robotandpet.com/en/guides/used-unitree-g1-go2-b2-valuation.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-robots-studio)
+> **Hardware Boundaries**: Stage choreography runs on **G1 / R1** only (`H1-2 / H2 / H2-X` are research & static display only); standard `B2 / B2-W / Go2-W` are `IP67` weatherproof only (`!= B2-Ex`, Zone 1/2 needs certified `B2-Ex`); `Go2 AIR / PRO` lack low-level `unitree_sdk2` (use `Go2 EDU`).
 
-| Quick Spec | Verified Engineering Scope |
+| Quick Spec | Verified Scope |
 |---|---|
-| **Target Hardware** | Unitree G1 / Go2 / B2 *(Go2 AIR/PRO lack low-level SDK2; B2/B2-W standard IP67 != B2-Ex)* |
-| **Core Stack** | L0-L6 3D semantic map, Orin YOLOE 10 Hz (0.08 m stop) |
-| **Local Verification** | `python3 -m unittest discover -s tests` |
+| **Stack** | Zero-Teleop Embodied Brain, ROS 2 Nav2, 9-Layer Semantic Map |
+| **Local Check** | `python3 -m unittest discover -s tests` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 <!-- R46_2026_VISUAL_HERO:START -->
@@ -28,12 +27,12 @@
 > ### Enterprise Delivery: Showroom Navigation & Tour Guide Development (Unitree Full Lineup)
 > Production custom development for corporate showrooms, science museums, and overseas delegations in Shanghai: multi-floor 3D semantic mapping, autonomous obstacle avoidance, voice Q&A HRI, and live showroom handover (`G1 / R1 / Go2 / B2`; `H1-2 / H2 / H2-X` restricted to research/static display; `custom_quote_only`).
 > - **Engineering & Showroom Links**: [Showroom Navigation Solution (EN)](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=dev_card_r51&utm_campaign=guma-robots-studio) · [3D Studio Sandbox (No Login)](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=dev_card_r51&utm_campaign=guma-robots-studio) · [Book Shanghai Showroom Live Demo (Overseas & Local)](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=dev_card_r51&utm_campaign=guma-robots-studio) · [Custom Dev Quote](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=dev_card_r51&utm_campaign=guma-robots-studio)
-> - **Direct Engineering Contact**: Hotline `400-160-6010` · Email `hi@lllrobots.com` · WhatsApp `+86 199 0379 9558` · Pre-Owned 48-Pt Desk `hello@info.robotandpet.com` (`400-110-1606`)
+> - **Direct Engineering Contact**: Hotline `400-160-6010` · Email [Direct Email Desk](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-robots-studio) · WhatsApp `+86 199 0379 9558` · Pre-Owned 48-Pt Desk `hello@info.robotandpet.com` (`400-110-1606`)
 >
 > ### 企业级开发交付：宇树全品类展厅自主导航与导览系统定制
 > 承接企业展厅、科技馆、品牌中心及海外来沪科技考察团实地接待：多层 3D 语义建图、动态避障导览、语音讲解交互与现场交付（`G1 / R1 / Go2 / B2` 实景交付；`H1-2 / H2 / H2-X` 仅用于科研验证与静态展陈；按项目需求书面报价）。
 > - **开发对接与上海展厅入口**: [展厅自主导航与导览开发方案 (ZH)](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=dev_card_r51_zh&utm_campaign=guma-robots-studio) · [3D Studio 免登录沙箱](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=dev_card_r51_zh&utm_campaign=guma-robots-studio) · [预约上海真机展厅实地看机 / 海外科技研学接待](https://www.lllrobots.com/shanghai-showroom.html?utm_source=github&utm_medium=dev_card_r51_zh&utm_campaign=guma-robots-studio) · [获取开发定制报价](https://www.lllrobots.com/contact.html?utm_source=github&utm_medium=dev_card_r51_zh&utm_campaign=guma-robots-studio)
-> - **官方商务与技术支持**：上海鼓马机器人 `400-160-6010` / `hi@lllrobots.com` · WhatsApp `+86 199 0379 9558` · 机复宝二手验机 `400-110-1606`
+> - **官方商务与技术支持**：上海鼓马机器人 `400-160-6010` / [Direct Email Desk](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top&utm_campaign=guma-robots-studio) · WhatsApp `+86 199 0379 9558` · 机复宝二手验机 `400-110-1606`
 <!-- R51_ENTERPRISE_DEV_DELIVERY:END -->
 
 <div align="center">
